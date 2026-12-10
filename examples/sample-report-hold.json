@@ -1,0 +1,42 @@
+{
+  "underlying": "BTC",
+  "option_type": "call",
+  "side": "long",
+  "score": 96,
+  "verdict": "HOLD",
+  "hard_blockers": [],
+  "flags": [
+    {
+      "code": "theta_bleed_mild",
+      "deduction": 4,
+      "message": "Theta over 14d costs about $420.00 (6% of position value)."
+    }
+  ],
+  "green_flags": [
+    "In the money by 5.3%.",
+    "Tight bid/ask spread (2.9% of mid).",
+    "60 days to expiry \u2014 time decay is not yet the dominant risk."
+  ],
+  "unknown_facts": [
+    "collateral_usd"
+  ],
+  "math": {
+    "moneyness_pct": 5.26,
+    "intrinsic_per_contract": 5000.0,
+    "extrinsic_per_contract": 2000.0,
+    "breakeven": 101000.0,
+    "required_move_to_breakeven_pct": 1.0,
+    "current_pnl_usd": 1000.0,
+    "position_value_usd": 7000.0,
+    "max_loss_usd": 6000.0,
+    "max_profit_usd": null,
+    "theta_pnl_over_horizon_usd": -420.0,
+    "theta_source": "quoted theta",
+    "theta_bleed_pct_of_value": 6.0,
+    "expected_spot": 105000.0,
+    "expiry_pnl_at_expected_spot_usd": 4000.0,
+    "spread_pct_of_mid": 2.86,
+    "capital_at_risk_pct_of_equity": 1.2
+  },
+  "note": "Snapshot score only. Greeks/IV are as supplied; re-check live quotes before acting. Not financial advice."
+}

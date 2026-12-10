@@ -1,0 +1,80 @@
+{
+  "underlying": "MOON",
+  "option_type": "call",
+  "side": "long",
+  "score": 0,
+  "verdict": "CLOSE NOW",
+  "hard_blockers": [
+    "Bid is 0 \u2014 there is no exit liquidity at any price right now."
+  ],
+  "flags": [
+    {
+      "code": "expiry_otm_critical",
+      "deduction": 35,
+      "message": "Out of the money with 1 day(s) to expiry \u2014 needs a 33.3% move just to reach the strike."
+    },
+    {
+      "code": "breakeven_far",
+      "deduction": 25,
+      "message": "Spot must move 52.0% favourably just to break even at expiry (152.00)."
+    },
+    {
+      "code": "extrinsic_heavy",
+      "deduction": 8,
+      "message": "100% of the premium is extrinsic (time) value with 1 days left \u2014 it decays to zero."
+    },
+    {
+      "code": "theta_bleed_severe",
+      "deduction": 20,
+      "message": "Theta over 1d costs about $40.00 (80% of position value)."
+    },
+    {
+      "code": "spread_wide",
+      "deduction": 15,
+      "message": "Bid/ask spread is 200.0% of mid \u2014 exiting costs a large slice of value."
+    },
+    {
+      "code": "iv_percentile_extreme",
+      "deduction": 15,
+      "message": "IV percentile 95 \u2014 long premium is historically expensive; an IV crush hurts even if direction is right."
+    },
+    {
+      "code": "delta_lottery",
+      "deduction": 15,
+      "message": "|delta| 0.02 \u2014 a lottery ticket; most such options expire worthless."
+    },
+    {
+      "code": "expected_move_insufficient",
+      "deduction": 10,
+      "message": "At your expected +2.0% spot move held to expiry, PnL is $-200.00."
+    },
+    {
+      "code": "event_iv_crush",
+      "deduction": 5,
+      "message": "A known event sits before expiry with elevated IV \u2014 expect an IV crush after it."
+    }
+  ],
+  "green_flags": [],
+  "unknown_facts": [
+    "collateral_usd"
+  ],
+  "math": {
+    "moneyness_pct": -33.33,
+    "intrinsic_per_contract": 0,
+    "extrinsic_per_contract": 0.5,
+    "breakeven": 152.0,
+    "required_move_to_breakeven_pct": 52.0,
+    "current_pnl_usd": -150.0,
+    "position_value_usd": 50.0,
+    "max_loss_usd": 200.0,
+    "max_profit_usd": null,
+    "theta_pnl_over_horizon_usd": -40.0,
+    "theta_source": "quoted theta",
+    "theta_bleed_pct_of_value": 80.0,
+    "expected_spot": 102.0,
+    "expiry_pnl_at_expected_spot_usd": -200.0,
+    "spread_pct_of_mid": 200.0,
+    "capital_at_risk_pct_of_equity": 2.0
+  },
+  "note": "Snapshot score only. Greeks/IV are as supplied; re-check live quotes before acting. Not financial advice."
+}
